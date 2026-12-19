@@ -15,8 +15,12 @@ To write a Python program that accepts a string and removes the character at a s
 8. Print the final result.
 
 ## 💻 Program
-Add Code Here
+<img width="478" height="340" alt="Screenshot 2026-12-19 205207" src="https://github.com/user-attachments/assets/3f6b82eb-95b5-43ec-9d8a-0cafefc97583" />
+
 
 ## Output
+<img width="301" height="95" alt="Screenshot 2026-12-19 205218" src="https://github.com/user-attachments/assets/3ca8d86d-cd3d-4e13-889d-16639d9efed4" />
+
 
 ## Result
+The character at index n ('e' at index 1 in "hello") is removed, returning "hllo".
