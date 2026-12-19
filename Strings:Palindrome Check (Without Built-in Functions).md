@@ -12,9 +12,13 @@ To write a Python program to check whether the string `"google"` is a **palindro
 4. Execute the program.
 
 ## 🧾 Program
+<img width="542" height="332" alt="Screenshot 2026-12-19 205558" src="https://github.com/user-attachments/assets/73370c25-91d3-4849-9610-0f4e34829299" />
 
-Add code here
+
 
 ## Output
 
+"google" is not a palindrome.
+
 ## Result
+The reversed form of "google" is "elgoog". Since "google" is not equal to "elgoog", "google" is not a palindrome.
