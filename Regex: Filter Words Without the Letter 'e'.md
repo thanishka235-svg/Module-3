@@ -14,7 +14,11 @@ To write a Python program that filters out and returns all elements from a list 
 5. Print the final filtered list.
 
 ## 🧾 Program
-Add code here
+<img width="527" height="285" alt="Screenshot 2026-12-19 205009" src="https://github.com/user-attachments/assets/7f837d10-186d-4562-8bef-4b776d0d9529" />
+
+
 ## Output
+['goal', 'sit']
 
 ## Result
+The words from the list ['goal', 'new', 'user', 'sit', 'eat', 'dinner'] that do not contain the letter 'e' are ['goal', 'sit'].
